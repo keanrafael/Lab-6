@@ -9,5 +9,6 @@ int main()
     printf("hello man");
 
     printf("hello man");
+    printf("hello man");
     return 0;
 }
